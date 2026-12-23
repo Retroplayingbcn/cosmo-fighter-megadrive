@@ -1,0 +1,18 @@
+SegaSonic Cosmo Fighter para Mega Drive - v1.0.1
+Port de Retroplayingbcn
+
+Este paquete no incluye la ROM del juego. Necesitas tu propio set
+sonicfgt (World) de MAME.
+
+1. Instala Python 3 y luego numpy:   python -m pip install numpy
+2. Copia tu sonicfgt.zip en esta carpeta.
+3. Ejecuta:                          python crear_rom.py sonicfgt.zip
+4. Obtendrás CosmoFighter_MD_v1.0.1.bin (2.097.152 bytes).
+
+CRC32 del resultado: BBE39E6C
+
+Controles: Start = empezar y pausar. A = disparo. B = cambiar de arma.
+C = palanca del mueble original. Izquierda y derecha = mover la nave.
+
+SegaSonic Cosmo Fighter (c) SEGA 1993. Proyecto de aficionado, gratuito
+y sin afiliación con SEGA.

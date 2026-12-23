@@ -1,0 +1,15 @@
+portH 10
+portH 14
+portH 20
+prot 00
+vdpreg 00=06
+vdpreg 01=04
+vdpreg 01=14
+vdpreg 01=44
+vdpreg 01=54
+vdpreg 0B=00
+vdpreg 0B=80
+vdpreg 0C=51
+vdpreg 0F=01
+vdpreg 0F=02
+vdpreg 10=01

@@ -1,0 +1,16 @@
+# Nunca subir ROM ni datos extraídos del juego
+*.bin
+!src/mode5_table.bin
+*.gen
+*.smd
+*.wav
+*.trace
+sonicfgt*
+*.zip
+roms/
+build/
+work/
+out/
+*.tmp
+__pycache__/
+*.pyc
