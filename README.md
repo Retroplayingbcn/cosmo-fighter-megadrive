@@ -2,7 +2,7 @@
 
 Port no oficial de **SegaSonic Cosmo Fighter** (recreativa, SEGA, 1993) para **Mega Drive / Genesis**. Se distribuye como parche: **no incluye ninguna ROM**, necesitas tu propio set `sonicfgt` (World) de MAME.
 
-**[⬇ Descargar la última versión](https://github.com/Retroplayingbcn/cosmo-fighter-megadrive/releases/latest)** · [English](#english)
+**[⬇ Descargar la última versión](https://github.com/Retroplayingbcn/cosmo-fighter-megadrive/releases/latest)** · [Vídeo](https://youtu.be/curyT2VKQdg) · [Artículo en RetroPlayingBCN](https://www.retroplayingbcn.es/2026/12/segasonic-cosmo-fighter-mega-drive-port.html) · [English](#english)
 
 ![Pantalla de título de SegaSonic Cosmo Fighter en Mega Drive, con Sonic en su nave](imagenes/01-segasonic-cosmo-fighter-mega-drive.webp)
 
@@ -95,5 +95,7 @@ Unofficial Mega Drive / Genesis port of **SegaSonic Cosmo Fighter** (SEGA arcade
 Expected output: `CosmoFighter_MD_v1.0.1.bin`, 2,097,152 bytes, CRC32 `BBE39E6C`. Do not apply the `.ips` by hand: the voices are extracted from your own ROM in a separate step.
 
 Controls: Start begins the game and pauses, Left/Right move, A fires, B changes weapon, C is the cabinet's lever.
+
+[Gameplay video](https://youtu.be/curyT2VKQdg) · [Article (Spanish)](https://www.retroplayingbcn.es/2026/12/segasonic-cosmo-fighter-mega-drive-port.html)
 
 v0.07 was tested on a real 60 Hz Mega Drive. v1.0.1 has only been tested on emulators so far. The game runs slower at 50 Hz.
